@@ -2,7 +2,7 @@
 
 A free VPN and security app for Windows 10 and 11: a one-click WireGuard VPN on Cloudflare WARP, threat protection, encrypted file sharing between your own PCs, and a Dark Web Monitor.
 
-**Download:** [zynaps.site](https://zynaps.site/#vpn) or the newest installer under [Releases](https://github.com/DavidTG08/SynapseVPN-releases/releases/latest).
+**Download:** [zynaps.site](https://zynaps.site/#vpn) or the newest installer under [Releases](https://github.com/zynaps-site/SynapseVPN-releases/releases/latest).
 SynapseVPN updates itself, so you only download it once.
 
 This repository only holds the installers and release notes.
