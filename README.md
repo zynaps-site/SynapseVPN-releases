@@ -30,3 +30,6 @@ Email [support@zynaps.site](mailto:support@zynaps.site), or click **?** in the a
 
 ### "isn't commonly downloaded" warning
 SynapseVPN is new, so Microsoft SmartScreen doesn't know it yet. In Edge, click **…** next to the download → **Keep** → **Show more** → **Keep anyway**. Only download SynapseVPN from zynaps.site or this page.
+
+## License
+The documentation and release notes in this repository are dedicated to the public domain under [CC0 1.0](LICENSE). The compiled SynapseVPN application binaries distributed in Releases remain proprietary freeware.
